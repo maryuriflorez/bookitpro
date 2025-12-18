@@ -1,0 +1,20 @@
+body {
+  min-height: 100vh;
+}
+
+/* Inputs más compactos */
+.form-control,
+.form-select {
+  height: 44px;
+  font-size: 0.95rem;
+}
+
+/* Cards más adultas */
+.card {
+  border-radius: 12px;
+}
+
+/* Menos aire infantil */
+.card-body {
+  padding: 1.25rem;
+}
